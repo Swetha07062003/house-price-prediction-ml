@@ -83,22 +83,25 @@ Models were evaluated using:
 ![Actual vs Predicted](images/actual_vs_predicted.png)
 
 ---
-
 ## ⚙️ Project Structure
 
+```
 House-Price-Prediction/
 │
-├── data/
-├── images/
-├── models/
-├── notebooks/
-├── src/
-│   ├── train.py
-│   ├── predict.py
+├── data/               # Dataset (generated or real)
+├── images/             # Saved graphs (heatmap, histograms, etc.)
+├── models/             # Trained ML model (.pkl file)
+├── notebooks/          # EDA scripts (eda.py)
+├── src/                # Core ML code
+│   ├── train.py        # Model training
+│   ├── predict.py      # Prediction script
+│   ├── preprocess.py   # Data preprocessing
 │
-├── README.md
-├── requirements.txt
-└── main.py
+├── main.py             # Entry point (optional)
+├── requirements.txt    # Dependencies
+├── setup_project.py    # Auto project generator
+└── README.md           # Project documentation
+```
 
 ---
 
